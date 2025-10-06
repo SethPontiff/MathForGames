@@ -1,0 +1,16 @@
+*.vsidx
+*.db
+*.db-shm
+*.db-wal
+*.opendb
+*.ipch
+.vs/MathForGames/v17/.suo
+*.json
+*.obj
+*.recipe
+*.ilk
+*.log
+*.tlog
+*.idb
+*.pdb
+*.exe
